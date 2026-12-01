@@ -1,11 +1,11 @@
 #vs code 설정 파일
-.vscode
+.vscode/
 
 #__pycache__ 폴더
-__pycache__
+__pycache__/
 
 #venv 폴더
-venv
+venv/
 
 #.env 파일
 .env
