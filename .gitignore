@@ -1,0 +1,11 @@
+#vs code 설정 파일
+.vscode
+
+#__pycache__ 폴더
+__pycache__
+
+#venv 폴더
+venv
+
+#.env 파일
+.env
